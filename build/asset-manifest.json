@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/static/css/main.749467a0.css",
-    "main.js": "/static/js/main.e5ee3f7f.js",
+    "main.js": "/static/js/main.bf950254.js",
     "static/media/heroMobile.png": "/static/media/heroMobile.25234ef387ce1223af4e.png",
     "static/media/herodesk.png": "/static/media/herodesk.608d4078a33accd4ec7c.png",
     "static/media/logoLang.png": "/static/media/logoLang.fae6bca4d50b86f2fdf1.png",
@@ -9,10 +9,10 @@
     "static/media/mixed_logo.png": "/static/media/mixed_logo.f78eaf8015f3416fa516.png",
     "index.html": "/index.html",
     "main.749467a0.css.map": "/static/css/main.749467a0.css.map",
-    "main.e5ee3f7f.js.map": "/static/js/main.e5ee3f7f.js.map"
+    "main.bf950254.js.map": "/static/js/main.bf950254.js.map"
   },
   "entrypoints": [
     "static/css/main.749467a0.css",
-    "static/js/main.e5ee3f7f.js"
+    "static/js/main.bf950254.js"
   ]
 }
